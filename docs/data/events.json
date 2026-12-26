@@ -2576,934 +2576,6 @@
     "allDay": false
   },
   {
-    "title": "Hot Iron",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/9924/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "07:00-08:00 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Sporthalle 8",
-      "notes": "ab Phase 3, 20 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T07:00:00",
-    "end": "2026-12-25T08:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Indoor Cycling",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/9295/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "07:00-08:00 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | -",
-      "location": "Sporthalle 7",
-      "notes": "ab Phase 3, 25 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T07:00:00",
-    "end": "2026-12-25T08:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3092/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "08:00-09:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T08:00:00",
-    "end": "2026-12-25T09:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2667/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "09:00-10:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T09:00:00",
-    "end": "2026-12-25T10:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2668/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "10:00-11:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T10:00:00",
-    "end": "2026-12-25T11:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2669/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "11:00-12:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T11:00:00",
-    "end": "2026-12-25T12:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Pilates N1",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/7130/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "11:30-12:30 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Dojo",
-      "notes": "Gebäude A (ZSSw), Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T11:30:00",
-    "end": "2026-12-25T12:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Online-Fitness Rückenfit ONLINE",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4902/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:00-13:00 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | -",
-      "location": "Online",
-      "notes": "ab Phase 3, 50 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:00:00",
-    "end": "2026-12-25T13:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Rückenfit 35+ mit LIVESTREAM",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/1360/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:00-13:00 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | -",
-      "location": "Sporthalle 8",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:00:00",
-    "end": "2026-12-25T13:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Schwimmen Allround N2+N3",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3905/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:00-13:00 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Schwimmhalle Neufeld",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:00:00",
-    "end": "2026-12-25T13:00:00",
-    "allDay": false
-  },
-  {
-    "title": "TRX Suspension Training TRX",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/9291/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:00-13:00 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Sporthalle 7",
-      "notes": "ab Phase 3, 20 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:00:00",
-    "end": "2026-12-25T13:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2670/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:00-13:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:00:00",
-    "end": "2026-12-25T13:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Kondi",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5585/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:15-13:30 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "TH Muesmatt",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:15:00",
-    "end": "2026-12-25T13:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Pilates Flow",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4116/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:15-13:15 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "vonRoll Raum B-124",
-      "notes": "ab Phase 3, 22 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:15:00",
-    "end": "2026-12-25T13:15:00",
-    "allDay": false
-  },
-  {
-    "title": "Pilates Flow",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4805/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:15-13:15 Uhr",
-      "dateinfo": "10. - 17.07.2026",
-      "location": "Dojo",
-      "notes": "Gebäude A (ZSSw), Ohne Anmeldung, AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:15:00",
-    "end": "2026-12-25T13:15:00",
-    "allDay": false
-  },
-  {
-    "title": "Vinyasa Yoga",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/7396/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:15-13:15 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Fechtsaal",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:15:00",
-    "end": "2026-12-25T13:15:00",
-    "allDay": false
-  },
-  {
-    "title": "Basketball Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5345/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:30-13:45 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Sporthalle 6",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:30:00",
-    "end": "2026-12-25T13:45:00",
-    "allDay": false
-  },
-  {
-    "title": "Fitboxe",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/9301/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:30-13:30 Uhr",
-      "dateinfo": "Phase 1 | 2 | - | 4 | 5",
-      "location": "Gym Fit Club Bern",
-      "notes": "ab Phase 4, 24 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:30:00",
-    "end": "2026-12-25T13:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Vinyasa Yoga 35+",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/1370/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "12:30-13:30 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Dojo",
-      "notes": "Gebäude A (ZSSw), Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T12:30:00",
-    "end": "2026-12-25T13:30:00",
-    "allDay": false
-  },
-  {
-    "title": "HipHop mit LIVESTREAM N1+N2",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/8087/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "13:00-14:00 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | -",
-      "location": "Sporthalle 8",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T13:00:00",
-    "end": "2026-12-25T14:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Online-Fitness HipHop ONLINE N1+N2",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4656/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "13:00-14:00 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | -",
-      "location": "Online",
-      "notes": "ab Phase 3, 50 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T13:00:00",
-    "end": "2026-12-25T14:00:00",
-    "allDay": false
-  },
-  {
-    "title": "TRX Suspension Training TRX",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/9866/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "13:00-14:00 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Sporthalle 7",
-      "notes": "ab Phase 3, 20 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T13:00:00",
-    "end": "2026-12-25T14:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2671/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "13:00-14:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T13:00:00",
-    "end": "2026-12-25T14:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2672/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "14:00-15:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T14:00:00",
-    "end": "2026-12-25T15:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2673/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "15:00-16:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T15:00:00",
-    "end": "2026-12-25T16:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Ballett Barre à Terre mit LIVESTREAM",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/1836/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "16:00-16:45 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Sporthalle 8",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T16:00:00",
-    "end": "2026-12-25T16:45:00",
-    "allDay": false
-  },
-  {
-    "title": "Cardio Step",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/9282/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "16:00-17:00 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | -",
-      "location": "Sporthalle 7",
-      "notes": "ab Phase 3, 25 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T16:00:00",
-    "end": "2026-12-25T17:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Fechten Degen N3",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5368/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "16:00-17:30 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | 5",
-      "location": "Fechtsaal",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T16:00:00",
-    "end": "2026-12-25T17:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Online-Fitness Barre à Terre ONLINE",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4662/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "16:00-16:45 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Online",
-      "notes": "ab Phase 4, 50 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T16:00:00",
-    "end": "2026-12-25T16:45:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2674/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "16:00-17:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T16:00:00",
-    "end": "2026-12-25T17:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Boxen",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5367/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "16:30-18:00 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Boxen zur Bildung",
-      "notes": "ab Phase 4, 20 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T16:30:00",
-    "end": "2026-12-25T18:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Ballett N2",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5338/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "16:45-18:00 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Sporthalle 8",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T16:45:00",
-    "end": "2026-12-25T18:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Flying Yoga Flow",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4431/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "17:00-18:00 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Sporthalle 7",
-      "notes": "ab Phase 3, 21 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T17:00:00",
-    "end": "2026-12-25T18:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Hatha Yoga",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5667/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "17:00-18:15 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | -",
-      "location": "Dojo",
-      "notes": "Gebäude A (ZSSw), Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T17:00:00",
-    "end": "2026-12-25T18:15:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2675/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "17:00-18:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T17:00:00",
-    "end": "2026-12-25T18:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Badminton Spieltraining",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2867/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:30 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Sporthalle 4",
-      "notes": "ab Phase 3, 16 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Ballett Spitzentanz",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5506/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:15 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Sporthalle 8",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:15:00",
-    "allDay": false
-  },
-  {
-    "title": "Basketball Spiel N2+N3",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5349/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:30 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | 5",
-      "location": "Sporthalle 5",
-      "notes": "ab Phase 3, 18 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Fussball Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5435/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:30 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Kunstrasenfeld ZSSw",
-      "notes": "ab Phase 3, 35 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Futsal",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3578/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:30 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Sporthallen 1+2",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Jodo",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/9341/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:00 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Sporthalle 7",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Karate",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/8107/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:30 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Karate-Kai Bern",
-      "notes": "ab Phase 4, 16 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Manege",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/8416/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:15 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | -",
-      "location": "Sporthalle 6",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:15:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2676/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Vinyasa Yoga Flow",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4807/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:00 Uhr",
-      "dateinfo": "10. - 17.07.2026",
-      "location": "Dojo",
-      "notes": "Gebäude A (ZSSw), Ohne Anmeldung, AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Volleyball 6-6 N1+N2",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/9918/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:00-19:30 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | -",
-      "location": "Sporthalle 3",
-      "notes": "ab Phase 3, 16 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:00:00",
-    "end": "2026-12-25T19:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Brazilian Jiu-Jitsu",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/6080/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:15-19:45 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Dojo",
-      "notes": "Gebäude A (ZSSw), Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:15:00",
-    "end": "2026-12-25T19:45:00",
-    "allDay": false
-  },
-  {
-    "title": "Salsa \"Isolationen, Bodymovements & Pasitos\" Salsa \"Isolationen, Bodymovements & Pasitos\"",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/6557/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:15-19:15 Uhr",
-      "dateinfo": "Phase - | - | - | 4 | -",
-      "location": "ATRIUM12 Raum Alpha",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:15:00",
-    "end": "2026-12-25T19:15:00",
-    "allDay": false
-  },
-  {
-    "title": "Salsa \"Isolationen, Bodymovements & Pasitos\" Salsa Men Styling",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5510/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:15-19:15 Uhr",
-      "dateinfo": "Phase - | 2 | - | - | -",
-      "location": "ATRIUM12 Raum Alpha",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:15:00",
-    "end": "2026-12-25T19:15:00",
-    "allDay": false
-  },
-  {
-    "title": "TRE® Vertiefung N2",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2263/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "18:30-20:30 Uhr",
-      "dateinfo": "11. - 18.06.2027",
-      "location": "vonRoll Raum B-124",
-      "notes": "Anmelden ab 01.03.2027, 07:00 Uhr",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T18:30:00",
-    "end": "2026-12-25T20:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Kendo",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5569/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "19:00-20:00 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "Sporthalle 7",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T19:00:00",
-    "end": "2026-12-25T20:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2677/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "19:00-20:00 Uhr",
-      "dateinfo": "10.07.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T19:00:00",
-    "end": "2026-12-25T20:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Manege",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2744/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "19:15-20:30 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | -",
-      "location": "Sporthalle 6",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T19:15:00",
-    "end": "2026-12-25T20:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Standard- und Lateintänze Freies Tanzen Standard-/Lateintänze und Discofox",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5730/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "19:15-20:30 Uhr",
-      "dateinfo": "Phase - | 2 | - | 4 | -",
-      "location": "ATRIUM12 Raum Beta",
-      "notes": "ab Phase 4, 30 freie Plätze",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T19:15:00",
-    "end": "2026-12-25T20:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Indoorklettern-Training N2",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3741/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "19:30-20:30 Uhr",
-      "dateinfo": "Phase - | 2 | 3 | 4 | -",
-      "location": "Sporthalle 6",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T19:30:00",
-    "end": "2026-12-25T20:30:00",
-    "allDay": false
-  },
-  {
-    "title": "Kungfu",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3785/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "19:30-21:00 Uhr",
-      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
-      "location": "Goju Kan Bern",
-      "notes": "Ohne Anmeldung, Unbeschränkt",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T19:30:00",
-    "end": "2026-12-25T21:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2678/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "20:00-21:00 Uhr",
-      "dateinfo": "21.08.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T20:00:00",
-    "end": "2026-12-25T21:00:00",
-    "allDay": false
-  },
-  {
-    "title": "Tennis Freies Spiel",
-    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2679/index_ger.html",
-    "extendedProps": {
-      "dow": "Fr",
-      "time": "21:00-22:00 Uhr",
-      "dateinfo": "21.08.2026 - 09.07.2027",
-      "location": "Allwetterplatz",
-      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
-      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
-      "tz": "Europe/Zurich"
-    },
-    "start": "2026-12-25T21:00:00",
-    "end": "2026-12-25T22:00:00",
-    "allDay": false
-  },
-  {
     "title": "Tennis Freies Spiel",
     "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3594/index_ger.html",
     "extendedProps": {
@@ -32554,6 +31626,38 @@
     "allDay": false
   },
   {
+    "title": "Tennis Freies Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3594/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "08:00-09:00 Uhr",
+      "dateinfo": "08.08.2026 - 10.07.2027",
+      "location": "Allwetterplatz",
+      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T08:00:00",
+    "end": "2027-01-23T09:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Hot Iron N2",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/8070/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "08:50-09:50 Uhr",
+      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
+      "location": "Sporthalle 8",
+      "notes": "ab Phase 3, 20 freie Plätze",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T08:50:00",
+    "end": "2027-01-23T09:50:00",
+    "allDay": false
+  },
+  {
     "title": "Langlauf Klassisch Grundkurs N1",
     "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/6069/index_ger.html",
     "extendedProps": {
@@ -32618,6 +31722,86 @@
     "allDay": false
   },
   {
+    "title": "TRX Suspension Training TRX",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/1843/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "09:00-10:00 Uhr",
+      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
+      "location": "Sporthalle 7",
+      "notes": "ab Phase 3, 20 freie Plätze",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T09:00:00",
+    "end": "2027-01-23T10:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Tennis Freies Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3595/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "09:00-10:00 Uhr",
+      "dateinfo": "08.08.2026 - 10.07.2027",
+      "location": "Allwetterplatz",
+      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T09:00:00",
+    "end": "2027-01-23T10:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Circuit Functional Bodysculpt",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5591/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "09:30-10:45 Uhr",
+      "dateinfo": "Phase - | 2 | 3 | 4 | -",
+      "location": "Sporthalle 4",
+      "notes": "Ohne Anmeldung, Unbeschränkt",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T09:30:00",
+    "end": "2027-01-23T10:45:00",
+    "allDay": false
+  },
+  {
+    "title": "TRE® Basis N1",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/2260/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "09:30-11:30 Uhr",
+      "dateinfo": "06. - 20.03.2027",
+      "location": "vonRoll Raum B-124",
+      "notes": "Anmelden ab 04.01.2027, 07:00 Uhr",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T09:30:00",
+    "end": "2027-01-23T11:30:00",
+    "allDay": false
+  },
+  {
+    "title": "Manege",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4181/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "09:45-12:00 Uhr",
+      "dateinfo": "Phase - | 2 | - | - | -",
+      "location": "Sporthallen 5+6",
+      "notes": "Ohne Anmeldung, Unbeschränkt",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T09:45:00",
+    "end": "2027-01-23T12:00:00",
+    "allDay": false
+  },
+  {
     "title": "Manege",
     "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4225/index_ger.html",
     "extendedProps": {
@@ -32631,6 +31815,70 @@
     },
     "start": "2027-01-23T09:45:00",
     "end": "2027-01-23T12:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Fit ins Weekend",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/1846/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "09:55-10:55 Uhr",
+      "dateinfo": "Phase - | 2 | 3 | 4 | -",
+      "location": "Sporthalle 8",
+      "notes": "Ohne Anmeldung, Unbeschränkt",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T09:55:00",
+    "end": "2027-01-23T10:55:00",
+    "allDay": false
+  },
+  {
+    "title": "Fussball Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/1418/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "10:00-12:00 Uhr",
+      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
+      "location": "Kunstrasenfeld ZSSw",
+      "notes": "ab Phase 3, 35 freie Plätze",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T10:00:00",
+    "end": "2027-01-23T12:00:00",
+    "allDay": false
+  },
+  {
+    "title": "TRX Suspension Training TRX",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/1482/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "10:00-11:00 Uhr",
+      "dateinfo": "Phase - | 2 | 3 | 4 | -",
+      "location": "Sporthalle 7",
+      "notes": "ab Phase 3, 20 freie Plätze",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T10:00:00",
+    "end": "2027-01-23T11:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Tennis Freies Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3596/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "10:00-11:00 Uhr",
+      "dateinfo": "08.08.2026 - 10.07.2027",
+      "location": "Allwetterplatz",
+      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T10:00:00",
+    "end": "2027-01-23T11:00:00",
     "allDay": false
   },
   {
@@ -32679,6 +31927,182 @@
     },
     "start": "2027-01-23T11:00:00",
     "end": "2027-01-23T12:30:00",
+    "allDay": false
+  },
+  {
+    "title": "Contemporary Dance N1",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5493/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "11:00-12:15 Uhr",
+      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
+      "location": "Sporthalle 7",
+      "notes": "Ohne Anmeldung, Unbeschränkt",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T11:00:00",
+    "end": "2027-01-23T12:15:00",
+    "allDay": false
+  },
+  {
+    "title": "Online-Fitness Vinyasa Yoga ONLINE N2",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/4659/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "11:00-12:00 Uhr",
+      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
+      "location": "Online",
+      "notes": "ab Phase 3, 50 freie Plätze",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T11:00:00",
+    "end": "2027-01-23T12:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Tennis Freies Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3597/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "11:00-12:00 Uhr",
+      "dateinfo": "08.08.2026 - 10.07.2027",
+      "location": "Allwetterplatz",
+      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T11:00:00",
+    "end": "2027-01-23T12:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Vinyasa Yoga mit LIVESTREAM N2",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/7134/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "11:00-12:00 Uhr",
+      "dateinfo": "Phase 1 | 2 | 3 | 4 | 5",
+      "location": "Sporthalle 8",
+      "notes": "Ohne Anmeldung, Unbeschränkt",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T11:00:00",
+    "end": "2027-01-23T12:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Zumba",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/7973/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "11:00-12:00 Uhr",
+      "dateinfo": "Phase - | 2 | 3 | 4 | 5",
+      "location": "TH Muesmatt",
+      "notes": "Ohne Anmeldung, Unbeschränkt",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T11:00:00",
+    "end": "2027-01-23T12:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Tennis Freies Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3113/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "12:00-13:00 Uhr",
+      "dateinfo": "08.08.2026 - 10.07.2027",
+      "location": "Allwetterplatz",
+      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T12:00:00",
+    "end": "2027-01-23T13:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Jazzdance N2",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/5521/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "12:15-13:30 Uhr",
+      "dateinfo": "Phase - | 2 | - | 4 | -",
+      "location": "Sporthalle 7",
+      "notes": "Ohne Anmeldung, Unbeschränkt",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T12:15:00",
+    "end": "2027-01-23T13:30:00",
+    "allDay": false
+  },
+  {
+    "title": "Tennis Freies Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3114/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "13:00-14:00 Uhr",
+      "dateinfo": "08.08.2026 - 10.07.2027",
+      "location": "Allwetterplatz",
+      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T13:00:00",
+    "end": "2027-01-23T14:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Tennis Freies Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3115/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "14:00-15:00 Uhr",
+      "dateinfo": "08.08.2026 - 10.07.2027",
+      "location": "Allwetterplatz",
+      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T14:00:00",
+    "end": "2027-01-23T15:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Tennis Freies Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3116/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "15:00-16:00 Uhr",
+      "dateinfo": "08.08.2026 - 10.07.2027",
+      "location": "Allwetterplatz",
+      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T15:00:00",
+    "end": "2027-01-23T16:00:00",
+    "allDay": false
+  },
+  {
+    "title": "Tennis Freies Spiel",
+    "url": "https://www.zssw.unibe.ch//www.zssw.unibe.ch/usp/zms/angebot/3117/index_ger.html",
+    "extendedProps": {
+      "dow": "Sa",
+      "time": "16:00-17:00 Uhr",
+      "dateinfo": "08.08.2026 - 10.07.2027",
+      "location": "Allwetterplatz",
+      "notes": "AUSFALL (Grund: Weihnachtsferien), 24.12.2026 - 02.01.2027",
+      "source": "https://www.zssw.unibe.ch/usp/zms/search.php",
+      "tz": "Europe/Zurich"
+    },
+    "start": "2027-01-23T16:00:00",
+    "end": "2027-01-23T17:00:00",
     "allDay": false
   },
   {
